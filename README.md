@@ -419,6 +419,39 @@ You're logged in to Atlassian but the session cookie wasn't found. This usually 
 
 Your session has expired. Log in again in Firefox and re-run the command.
 
+## Legal & Disclaimer
+
+### Trademark Notices
+
+**Atlassian®**, **Jira®**, and **Confluence®** are registered trademarks of
+[Atlassian Pty Ltd](https://www.atlassian.com). **Firefox®** is a registered
+trademark of the [Mozilla Foundation](https://www.mozilla.org). This project is
+not affiliated with, endorsed by, or sponsored by Atlassian or Mozilla. All
+trademarks are the property of their respective owners.
+
+### No Affiliation
+
+This is an independent, community-developed tool. It is not an official
+Atlassian or Mozilla product and has no official relationship with either
+company.
+
+### Atlassian Terms of Service
+
+This tool interacts with the Atlassian Cloud REST API by extracting session
+cookies from a local Firefox browser profile. This approach is outside the
+official authentication mechanisms (OAuth 2.0 / API tokens) described in
+[Atlassian's developer documentation](https://developer.atlassian.com/). Using
+this tool may not comply with
+[Atlassian's Terms of Service](https://www.atlassian.com/legal/cloud-terms-of-service).
+**You use this tool at your own risk.** The author accepts no liability for any
+consequences arising from its use, including but not limited to account
+suspension or data loss.
+
+### Warranty Disclaimer
+
+This software is provided **"as is"**, without warranty of any kind, express or
+implied. See the [MIT License](#license) below for the full terms.
+
 ## License
 
 MIT
